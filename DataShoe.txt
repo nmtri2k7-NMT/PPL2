@@ -1,0 +1,165 @@
+#DRESSSHOE
+Ma san pham: CL-002
+Ten san pham: Oakpark Mid
+Hang san xuat: Clarks
+Kich co: 37
+Mau sac: Nau dam
+Chat lieu da: Da cao cap
+Kieu dang: Mid-top Casual
+Don gia: 3400000
+So luong: 11
+--------------------------------------------------
+#SPORTSHOE
+Ma san pham: AD-004
+Ten san pham: Tennis Classic
+Hang san xuat: Nike
+Kich co: 44
+Mau sac: Xanh la ma
+Mon the thao: Tennis
+Cong nghe dem: Foam Midsole
+Don gia: 2930000
+So luong: 18
+--------------------------------------------------
+#DRESSSHOE
+Ma san pham: LF-003
+Ten san pham: Penny Loafer
+Hang san xuat: La Force
+Kich co: 42
+Mau sac: Den
+Chat lieu da: Da bo
+Kieu dang: Loafer 
+Don gia: 1990000
+So luong: 21
+--------------------------------------------------
+#SPORTSHOE
+Ma san pham: AD-001
+Ten san pham: Adizero Adios
+Hang san xuat: Adidas
+Kich co: 41
+Mau sac: Xam/Den
+Mon the thao: Chay bo
+Cong nghe dem: Lightstrike Pro
+Don gia: 7100000
+So luong: 7
+--------------------------------------------------
+#DRESSSHOE
+Ma san pham: LF-002
+Ten san pham: Boots
+Hang san xuat: La Force
+Kich co: 43
+Mau sac: Xanh nau
+Chat lieu da: Da bo
+Kieu dang: Chukka Boots
+Don gia: 1645000
+So luong: 19
+--------------------------------------------------
+#SPORTSHOE
+Ma san pham: BT-003
+Ten san pham: Hunter Midnight
+Hang san xuat: Biti's
+Kich co: 40
+Mau sac: Xanh tim
+Mon the thao: Chay bo
+Cong nghe dem: Lite Flex
+Don gia: 1950000
+So luong: 26
+--------------------------------------------------
+#SPORTSHOE
+Ma san pham: NK-003
+Ten san pham: Vomero Plus
+Hang san xuat: Nike
+Kich co: 45
+Mau sac: Xanh Den
+Mon the thao: Chay bo
+Cong nghe dem: Maximum
+Don gia: 5129000
+So luong: 12
+--------------------------------------------------
+#SPORTSHOE
+Ma san pham: BT-002
+Ten san pham: Hunter Midnight
+Hang san xuat: Bitis
+Kich co: 39
+Mau sac: Xanh Duong
+Mon the thao: Chay bo
+Cong nghe dem: Lite Flex
+Don gia: 1950000
+So luong: 38
+--------------------------------------------------
+#DRESSSHOE
+Ma san pham: CL-001
+Ten san pham: Bowburn Lace
+Hang san xuat: Clarks
+Kich co: 40
+Mau sac: Nau
+Chat lieu da: Da bo that
+Kieu dang: Derby
+Don gia: 2550000
+So luong: 14
+--------------------------------------------------
+#SPORTSHOE
+Ma san pham: BT-001
+Ten san pham: Hunter Vector
+Hang san xuat: Biti's
+Kich co: 43
+Mau sac: Xam
+Mon the thao: Tennis
+Cong nghe dem: IP dan hoi
+Don gia: 930000
+So luong: 42
+--------------------------------------------------
+#DRESSSHOE
+Ma san pham: BC-001
+Ten san pham: Classic Oxford
+Hang san xuat: Be Classy
+Kich co: 47
+Mau sac: Nau
+Chat lieu da: Da bo that
+Kieu dang: Oxford
+Don gia: 1110000
+So luong: 23
+--------------------------------------------------
+#DRESSSHOE
+Ma san pham: LF-001
+Ten san pham: Penny Loafer
+Hang san xuat: La Force
+Kich co: 40
+Mau sac: Den
+Chat lieu da: Da bo
+Kieu dang: Hien dai
+Don gia: 1750000
+So luong: 20
+--------------------------------------------------
+#SPORTSHOE
+Ma san pham: PM-001
+Ten san pham: Deviate Elite
+Hang san xuat: Puma
+Kich co: 39
+Mau sac: Hong
+Mon the thao: Gym
+Cong nghe dem: Nitrofoam Elite
+Don gia: 6300000
+So luong: 12
+--------------------------------------------------
+#SPORTSHOE
+Ma san pham: NK-002
+Ten san pham: Nike Precision
+Hang san xuat: Nike
+Kich co: 41
+Mau sac: Xanh la/Than den
+Mon the thao: Bong ro
+Cong nghe dem: Sculpted Foam
+Don gia: 2119000
+So luong: 22
+--------------------------------------------------
+#SPORTSHOE
+Ma san pham: NK-001
+Ten san pham: Nike United Phantom
+Hang san xuat: Nike
+Kich co: 42
+Mau sac: Trang bac
+Mon the thao: Bong ro
+Cong nghe dem: Nike Air
+Don gia: 3519000
+So luong: 17
+--------------------------------------------------
